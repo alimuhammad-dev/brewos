@@ -175,3 +175,8 @@ Review the complete landing at the Phase 01F visual gate. Phase 02 requires land
 - Changed the playground workbench and metadata, the shared coffee parts data and its homepage consumer, the ordering demo, the asset provenance and the QA records. `npm.cmd run lint`, `npm.cmd run typecheck` and `npm.cmd run build` passed from `apps/web`. The refreshed production preview on port 3174 served both routes, the GLB and the WebP poster with HTTP 200.
 - Independent Chromium checks passed all 15 homepage groups. Playground checks covered four widths, keyboard scrubbing, playback, scroll interruption, context recovery and static fallbacks. Repeated frames at 50% and 0% matched exactly. Both suites finished without browser errors. One immediate resize after the timing stress test timed out on the first run. Focused Home/End checks and a full rerun after layout settled passed. Physical handset performance is unmeasured.
 - [Exploded machine](docs/qa/01f/playground-exploded.jpg) · [Mobile scrubber](docs/qa/01f/playground-mobile-halfway.jpg) · [Static fallback](docs/qa/01f/playground-reduced-motion.jpg). Implementation and local QA are complete. Final visual acceptance is pending.
+
+### 2026-12-15 — Standalone repository
+
+- Extracted BrewOS and its project history from `python-course`. Added a root `.gitignore` for the local `debug.log`.
+- Verified the extracted Git tree against the original. Lint and the Next.js production build passed from `apps/web`.
